@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Work – 6x6 Builders</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pages.css">
+
+    <style>
+        /* ===== LIGHTBOX ===== */
+        .lightbox {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            background: rgba(0,0,0,0.94);
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .lightbox.open { display: flex; }
+
+        .lb-header {
+            width: 100%;
+            max-width: 1100px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 16px;
+        }
+        .lb-title   { color: #fff; font-size: 18px; font-weight: 700; }
+        .lb-counter { color: rgba(255,255,255,0.5); font-size: 14px; margin-top: 4px; }
+        .lb-close {
+            background: none; border: none; color: #fff;
+            font-size: 30px; cursor: pointer; padding: 4px 10px;
+            border-radius: 6px; transition: background 0.2s;
+        }
+        .lb-close:hover { background: rgba(255,255,255,0.12); }
+
+        .lb-stage {
+            width: 100%; max-width: 1100px;
+            display: flex; align-items: center;
+            justify-content: center; gap: 16px;
+        }
+        .lb-main-img {
+            flex: 1; max-height: 62vh;
+            object-fit: contain; border-radius: 10px;
+            transition: opacity 0.25s ease;
+        }
+        .lb-main-img.fade { opacity: 0; }
+
+        .lb-arrow {
+            flex-shrink: 0; width: 48px; height: 48px;
+            background: rgba(255,255,255,0.1);
+            border: 2px solid rgba(255,255,255,0.25);
+            border-radius: 50%; color: #fff; font-size: 22px;
+            cursor: pointer; display: flex; align-items: center;
+            justify-content: center; transition: background 0.2s, border-color 0.2s;
+        }
+        .lb-arrow:hover { background: var(--primary); border-color: var(--primary); color: var(--dark); }
+
+        .lb-thumbs {
+            display: flex; gap: 10px; margin-top: 16px;
+            overflow-x: auto; max-width: 1100px; width: 100%; padding-bottom: 6px;
+        }
+        .lb-thumbs::-webkit-scrollbar { height: 4px; }
+        .lb-thumbs::-webkit-scrollbar-thumb { background: var(--primary); border-radius: 4px; }
+        .lb-thumb {
+            flex-shrink: 0; width: 90px; height: 64px;
+            object-fit: cover; border-radius: 6px; cursor: pointer;
+            border: 2px solid transparent; opacity: 0.5;
+            transition: opacity 0.2s, border-color 0.2s;
+        }
+        .lb-thumb:hover { opacity: 0.85; }
+        .lb-thumb.active { border-color: var(--primary); opacity: 1; }
+
+        /* ===== CHAT POPUP ===== */
+        .chat-popup {
+            position: fixed;
+            bottom: 90px;
+            right: 24px;
+            width: 300px;
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.18);
+            z-index: 9998;
+            overflow: hidden;
+            display: none;
+            flex-direction: column;
+            animation: popUp 0.3s ease;
+        }
+        .chat-popup.open { display: flex; }
+
+        @keyframes popUp {
+            from { opacity: 0; transform: translateY(20px) scale(0.95); }
+            to   { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        .chat-popup-head {
+            background: var(--primary);
+            padding: 16px 18px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .chat-popup-head h4 { font-size: 15px; font-weight: 700; color: var(--dark); }
+        .chat-popup-head p  { font-size: 12px; color: rgba(0,0,0,0.55); margin-top: 2px; }
+        .chat-popup-close {
+            background: none; border: none; font-size: 20px;
+            cursor: pointer; color: var(--dark); padding: 0 4px;
+        }
+
+        .chat-popup-body { padding: 20px 18px; }
+        .chat-popup-body p {
+            font-size: 13px; color: #555; margin-bottom: 16px; line-height: 1.6;
+        }
+
+        .chat-socmed {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .chat-socmed a {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 11px 14px;
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: opacity 0.2s, transform 0.2s;
+            color: #fff;
+        }
+        .chat-socmed a:hover { opacity: 0.88; transform: translateX(4px); }
+        .chat-socmed a i { font-size: 20px; }
+
+        .chat-socmed .btn-fb       { background: #1877F2; }
+        .chat-socmed .btn-ig       { background: linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888); }
+        .chat-socmed .btn-wa       { background: #25D366; }
+        .chat-socmed .btn-tiktok   { background: #000000; }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="6x6logo.png" alt="6x6Builders Logo">
+                <span>6x6Builders</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html"    class="nav-link">Home</a></li>
+                <li><a href="about.html"    class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="work.html"     class="nav-link active">Work</a></li>
+                <li><a href="contact.html"  class="nav-link">Contact</a></li>
+                <li><a href="contact.html"  class="nav-cta">Get a Quote</a></li>
+            </ul>
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <div class="page-hero">
+        <div class="page-hero-overlay"></div>
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1974&auto=format&fit=crop" alt="Our Work">
+        <div class="page-hero-content">
+            <p class="page-hero-tag">Portfolio</p>
+            <h1>Recent Projects</h1>
+            <p class="page-hero-sub">Click any project to view the full photo gallery.</p>
+        </div>
+    </div>
+
+    <!-- WORK SECTION -->
+    <section class="page-section">
+        <div class="page-container">
+
+            <div class="section-title">
+                <h4>Our Work</h4>
+                <h2>Featured Projects</h2>
+            </div>
+
+            <div class="work-full-grid">
+
+                <!-- Our Real Projects (local photos) -->
+                <div class="work-card" onclick="openGallery(0)">
+                    <img src="s6x64.png" alt="Project 6x6 #1">
+                    <div class="work-overlay"><span>View Project</span></div>
+                    <div class="work-info">
+                        <h3>6x6 Project #1</h3>
+                        <p>Premium build with high-quality craftsmanship</p>
+                    </div>
+                </div>
+
+                <div class="work-card" onclick="openGallery(1)">
+                    <img src="6x62.jpg" alt="Project 6x6 #2">
+                    <div class="work-overlay"><span>View Project</span></div>
+                    <div class="work-info">
+                        <h3>6x6 Project #2</h3>
+                        <p>Modern design with elegant finishes</p>
+                    </div>
+                </div>
+
+                <div class="work-card" onclick="openGallery(2)">
+                    <img src="6x63.jpg" alt="Project 6x6 #3">
+                    <div class="work-overlay"><span>View Project</span></div>
+                    <div class="work-info">
+                        <h3>6x6 Project #3</h3>
+                        <p>Complete renovation and interior transformation</p>
+                    </div>
+                </div>
+
+                <div class="work-card" onclick="openGallery(3)">
+                    <img src="6x64.jpg" alt="Project 6x6 #4">
+                    <div class="work-overlay"><span>View Project</span></div>
+                    <div class="work-info">
+                        <h3>6x6 Project #4</h3>
+                        <p>Custom construction with exceptional detail</p>
+                    </div>
+                </div>
+
+                <div class="work-card" onclick="openGallery(4)">
+                    <img src="6x66.jpg" alt="Project 6x6 #5">
+                    <div class="work-overlay"><span>View Project</span></div>
+                    <div class="work-info">
+                        <h3>6x6 Project #5</h3>
+                        <p>Stylish and functional living space</p>
+                    </div>
+                </div>
+
+                <!-- Additional projects with stock photos -->
+                <div class="work-card" onclick="openGallery(5)">
+                    <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=1200&auto=format&fit=crop" alt="Living Room">
+                    <div class="work-overlay"><span>View Project</span></div>
+                    <div class="work-info">
+                        <h3>Modern Living Room Renovation</h3>
+                        <p>Complete transformation with open concept design</p>
+                    </div>
+                </div>
+
+                <div class="work-card" onclick="openGallery(6)">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1200&auto=format&fit=crop" alt="Kitchen">
+                    <div class="work-overlay"><span>View Project</span></div>
+                    <div class="work-info">
+                        <h3>Contemporary Kitchen Remodel</h3>
+                        <p>Custom cabinetry and luxury finishes</p>
+                    </div>
+                </div>
+
+                <div class="work-card" onclick="openGallery(7)">
+                    <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?q=80&w=1200&auto=format&fit=crop" alt="Bedroom">
+                    <div class="work-overlay"><span>View Project</span></div>
+                    <div class="work-info">
+                        <h3>Master Bedroom Suite</h3>
+                        <p>Elegant design with spa-like bathroom</p>
+                    </div>
+                </div>
+
+                <div class="work-card" onclick="openGallery(8)">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=1200&auto=format&fit=crop" alt="Bathroom">
+                    <div class="work-overlay"><span>View Project</span></div>
+                    <div class="work-info">
+                        <h3>Luxury Bathroom Remodel</h3>
+                        <p>High-end fixtures and custom tile work</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <h2>6x6 Builders</h2>
+        <p>© 2026 All Rights Reserved.</p>
+    </footer>
+
+    <!-- CHAT BUTTON -->
+    <div class="chat-btn" id="chatBtn" onclick="toggleChat()">
+        <i class="ri-message-3-fill"></i>
+        <span>Let's Chat!</span>
+    </div>
+
+    <!-- CHAT POPUP -->
+    <div class="chat-popup" id="chatPopup">
+        <div class="chat-popup-head">
+            <div>
+                <h4>6x6 Builders</h4>
+                <p>We're here to help! Reach us on:</p>
+            </div>
+            <button class="chat-popup-close" onclick="toggleChat()">
+                <i class="ri-close-line"></i>
+            </button>
+        </div>
+        <div class="chat-popup-body">
+            <p>Choose a platform to connect with us directly:</p>
+            <div class="chat-socmed">
+                <a href="https://facebook.com" target="_blank" class="btn-fb">
+                    <i class="ri-facebook-fill"></i> Facebook
+                </a>
+                <a href="https://instagram.com" target="_blank" class="btn-ig">
+                    <i class="ri-instagram-line"></i> Instagram
+                </a>
+                <a href="https://wa.me/1234567890" target="_blank" class="btn-wa">
+                    <i class="ri-whatsapp-line"></i> WhatsApp
+                </a>
+                <a href="https://tiktok.com" target="_blank" class="btn-tiktok">
+                    <i class="ri-tiktok-line"></i> TikTok
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- LIGHTBOX MODAL -->
+    <div class="lightbox" id="lightbox">
+        <div class="lb-header">
+            <div>
+                <div class="lb-title" id="lbTitle"></div>
+                <div class="lb-counter" id="lbCounter"></div>
+            </div>
+            <button class="lb-close" onclick="closeLightbox()">
+                <i class="ri-close-line"></i>
+            </button>
+        </div>
+        <div class="lb-stage">
+            <button class="lb-arrow" onclick="changePhoto(-1)"><i class="ri-arrow-left-s-line"></i></button>
+            <img class="lb-main-img" id="lbMainImg" src="" alt="">
+            <button class="lb-arrow" onclick="changePhoto(1)"><i class="ri-arrow-right-s-line"></i></button>
+        </div>
+        <div class="lb-thumbs" id="lbThumbs"></div>
+    </div>
+
+    <script src="nav.js"></script>
+    <script>
+        // ===== CHAT TOGGLE =====
+        function toggleChat() {
+            document.getElementById('chatPopup').classList.toggle('open');
+        }
+        // Close chat if clicking outside
+        document.addEventListener('click', function(e) {
+            const popup = document.getElementById('chatPopup');
+            const btn   = document.getElementById('chatBtn');
+            if (popup.classList.contains('open') && !popup.contains(e.target) && !btn.contains(e.target)) {
+                popup.classList.remove('open');
+            }
+        });
+
+        // ===== PROJECT DATA =====
+        const projects = [
+            {
+                title: "6x6 Project #1",
+                photos: ["s6x61.png","s6x62.png","s6x63.png","s6x64.png"]
+            },
+            {
+                title: "6x6 Project #2",
+                photos: ["6x62.jpg","6x61.jpg","6x63.jpg","6x64.jpg","6x65.jpg"]
+            },
+            {
+                title: "6x6 Project #3",
+                photos: ["6x63.jpg","6x61.jpg","6x62.jpg","6x64.jpg","6x65.jpg"]
+            },
+            {
+                title: "6x6 Project #4",
+                photos: ["6x64.jpg","6x61.jpg","6x62.jpg","6x63.jpg","6x65.jpg"]
+            },
+            {
+                title: "6x6 Project #5",
+                photos: ["6x67.jpg","6x67.jpg","6x68.jpg","6x69.jpg","6x610.jpg","6x611.jpg"]
+            },
+            {
+                title: "Modern Living Room Renovation",
+                photos: [
+                    "https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=1200&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?q=80&w=1200&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=1200&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1567016432779-094069958ea5?q=80&w=1200&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=1200&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=1200&auto=format&fit=crop"
+                ]
+            },
+            {
+                title: "Contemporary Kitchen Remodel",
+                photos: [
+                    "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1200&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?q=80&w=1200&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1588854337236-6889d631faa8?q=80&w=1200&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1484154218962-a197022b5858?q=80&w=1200&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?q=80&w=1200&auto=format&fit=crop"
+                ]
+            },
+            {
+                title: "Master Bedroom Suite",
+                photos: [
+                    "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?q=80&w=1200&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1200&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?q=80&w=1200&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1560185007-c5ca9d2c014d?q=80&w=1200&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?q=80&w=1200&auto=format&fit=crop"
+                ]
+            },
+            {
+                title: "Luxury Bathroom Remodel",
+                photos: [
+                    "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=1200&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?q=80&w=1200&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1620626011761-996317702519?q=80&w=1200&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=1200&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1600566752355-35792bedcfea?q=80&w=1200&auto=format&fit=crop"
+                ]
+            }
+        ];
+
+        let currentProject = 0;
+        let currentPhoto   = 0;
+
+        function openGallery(idx) {
+            currentProject = idx;
+            currentPhoto   = 0;
+            renderLightbox();
+            document.getElementById('lightbox').classList.add('open');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('open');
+            document.body.style.overflow = '';
+        }
+
+        function changePhoto(dir) {
+            const photos = projects[currentProject].photos;
+            currentPhoto = (currentPhoto + dir + photos.length) % photos.length;
+            updateMainImage();
+            highlightThumb();
+        }
+
+        function goToPhoto(idx) {
+            currentPhoto = idx;
+            updateMainImage();
+            highlightThumb();
+        }
+
+        function updateMainImage() {
+            const img = document.getElementById('lbMainImg');
+            img.classList.add('fade');
+            setTimeout(() => {
+                img.src = projects[currentProject].photos[currentPhoto];
+                img.classList.remove('fade');
+            }, 200);
+            const total = projects[currentProject].photos.length;
+            document.getElementById('lbCounter').textContent = `${currentPhoto + 1} / ${total} photos`;
+        }
+
+        function highlightThumb() {
+            document.querySelectorAll('.lb-thumb').forEach((t, i) => {
+                t.classList.toggle('active', i === currentPhoto);
+            });
+            const active = document.querySelector('.lb-thumb.active');
+            if (active) active.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+        }
+
+        function renderLightbox() {
+            const proj = projects[currentProject];
+            document.getElementById('lbTitle').textContent   = proj.title;
+            document.getElementById('lbCounter').textContent = `1 / ${proj.photos.length} photos`;
+            document.getElementById('lbMainImg').src         = proj.photos[0];
+            document.getElementById('lbThumbs').innerHTML    = proj.photos.map((src, i) =>
+                `<img class="lb-thumb${i===0?' active':''}" src="${src}" alt="Photo ${i+1}" onclick="goToPhoto(${i})">`
+            ).join('');
+        }
+
+        document.getElementById('lightbox').addEventListener('click', function(e) {
+            if (e.target === this) closeLightbox();
+        });
+
+        document.addEventListener('keydown', function(e) {
+            if (!document.getElementById('lightbox').classList.contains('open')) return;
+            if (e.key === 'ArrowRight') changePhoto(1);
+            if (e.key === 'ArrowLeft')  changePhoto(-1);
+            if (e.key === 'Escape')     closeLightbox();
+        });
+    </script>
+</body>
+</html>

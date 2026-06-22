@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us – 6x6 Builders</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pages.css">
+    <link rel="stylesheet" href="chatbot.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="6x6logo.png" alt="6x6Builders Logo">
+                <span>6x6Builders</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="work.html" class="nav-link">Work</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                <li><a href="contact.html" class="nav-cta">Get a Quote</a></li>
+            </ul>
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <div class="page-hero">
+        <div class="page-hero-overlay"></div>
+        <img src="https://images.unsplash.com/photo-1423666639041-f56000c27a9a?q=80&w=1974&auto=format&fit=crop" alt="Contact Us">
+        <div class="page-hero-content">
+            <p class="page-hero-tag">Get In Touch</p>
+            <h1>Contact Us</h1>
+            <p class="page-hero-sub">Let's discuss your next project and bring your vision to life.</p>
+        </div>
+    </div>
+
+    <!-- CONTACT SECTION -->
+    <section class="page-section">
+        <div class="page-container">
+
+            <div class="contact-layout">
+
+                <div class="contact-info-box">
+                    <h2>Let's Start a Conversation</h2>
+                    <p>Have a project in mind? Fill out the form and our team will get back to you within 24 hours.</p>
+
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="ri-phone-line"></i>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>282897250</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <i class="ri-mail-line"></i>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p>6x6builders@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <i class="ri-map-pin-line"></i>
+                            <div>
+                                <h4>Visit Us</h4>
+                                <p>91 E. Manalo Avenue, formerly E. Rodriguez, Santo Niño, Marikina City, Philippines, 1800</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-box">
+                    <form class="contact-form">
+                        <div class="form-row">
+                            <input type="text" placeholder="First Name" required>
+                            <input type="text" placeholder="Last Name" required>
+                        </div>
+                        <input type="email" placeholder="Your Email" required>
+                        <input type="tel" placeholder="Phone Number">
+                        <select required>
+                            <option value="">Select a Service</option>
+                            <option value="remodeling">Home Remodeling</option>
+                            <option value="interior">Interior Design</option>
+                            <option value="construction">Construction</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <textarea rows="6" placeholder="Tell us about your project"></textarea>
+                        <button type="submit">Send Message</button>
+                    </form>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <h2>6x6 Builders</h2>
+        <p>© 2026 All Rights Reserved.</p>
+    </footer>
+
+    <!-- CHAT BUTTON -->
+    <div class="chat-btn" id="chatBtn" onclick="toggleChat()">
+        <i class="ri-message-3-fill"></i>
+        <span>Let's Chat!</span>
+    </div>
+
+    <!-- CHAT POPUP -->
+    <div class="chat-popup" id="chatPopup">
+        <div class="chat-popup-head">
+            <div>
+                <h4>6x6 Builders</h4>
+                <p>We're here to help! Reach us on:</p>
+            </div>
+            <button class="chat-popup-close" onclick="toggleChat()">
+                <i class="ri-close-line"></i>
+            </button>
+        </div>
+        <div class="chat-popup-body">
+            <p>Choose a platform to connect with us directly:</p>
+            <div class="chat-socmed">
+                <a href="https://www.facebook.com/6x6BuildersCorp" target="_blank" class="btn-fb">
+                    <i class="ri-facebook-fill"></i> Facebook
+                </a>
+                <a href="https://www.instagram.com/6x6builders?fbclid=IwY2xjawSiOtNleHRuA2FlbQIxMABicmlkETFHS0lEbXJiRUdmeDNiTTV5c3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHpEFP7iomWLID5vK8JJMD8GgPmnDxMMAQxHjlES5K1NLt3r6H3WShAo50DyB_aem_TLC-VBQD7CCD9C6D_SMQ3Q" target="_blank" class="btn-ig">
+                    <i class="ri-instagram-line"></i> Instagram
+                </a>
+                <a href="https://wa.me/1234567890" target="_blank" class="btn-wa">
+                    <i class="ri-whatsapp-line"></i> WhatsApp
+                </a>
+                <a href="https://tiktok.com" target="_blank" class="btn-tiktok">
+                    <i class="ri-tiktok-line"></i> TikTok
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="nav.js"></script>
+    <script src="chat.js"></script>
+</body>
+</html>

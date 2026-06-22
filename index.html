@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>6x6 Builders</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pages.css">
+    <link rel="stylesheet" href="chatbot.css">
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="6x6logo.png" alt="6x6Builders Logo">
+                <span>6x6Builders</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html"   class="nav-link active">Home</a></li>
+                <li><a href="about.html"   class="nav-link">About</a></li>
+                <li><a href="services.html"class="nav-link">Services</a></li>
+                <li><a href="work.html"    class="nav-link">Work</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="contact.html" class="nav-cta">Get a Quote</a></li>
+            </ul>
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+
+        <!-- SLIDER IMAGES -->
+        <div class="hero-slider" id="heroSlider">
+            <div class="hero-slide active"><img src="pichead.png"  alt="6x6 Builders Project"></div>
+            
+        
+            
+            <div class="hero-slide"><img src="6x66.jpg"  alt="6x6 Builders Project"></div>
+            <div class="hero-slide"><img src="6x67.jpg"  alt="6x6 Builders Project"></div>
+            <div class="hero-slide"><img src="6x68.jpg"  alt="6x6 Builders Project"></div>
+            <div class="hero-slide"><img src="6x69.jpg"  alt="6x6 Builders Project"></div>
+            <div class="hero-slide"><img src="6x610.jpg" alt="6x6 Builders Project"></div>
+            <div class="hero-slide"><img src="6x611.jpg" alt="6x6 Builders Project"></div>
+        </div>
+
+        <!-- OVERLAY -->
+        <div class="hero-overlay"></div>
+
+        <!-- TEXT CONTENT -->
+        <div class="hero-content">
+            <p class="hero-tag">Premium Construction &amp; Remodeling</p>
+            <h1 class="hero-title">Let's Bring Your<br>Vision To Life</h1>
+            <p class="hero-sub">
+                6x6 Builders delivers high-quality construction, remodeling, and interior transformation services tailored to your lifestyle.
+            </p>
+            <div class="hero-actions">
+                <a href="contact.html" class="hero-btn primary">Get A Free Estimate</a>
+                <a href="work.html"    class="hero-btn secondary">View Our Work</a>
+            </div>
+        </div>
+
+        <!-- PREV / NEXT ARROWS -->
+        <button class="hero-arrow hero-arrow-prev" id="heroPrev" aria-label="Previous slide">
+            <i class="ri-arrow-left-s-line"></i>
+        </button>
+        <button class="hero-arrow hero-arrow-next" id="heroNext" aria-label="Next slide">
+            <i class="ri-arrow-right-s-line"></i>
+        </button>
+
+        <!-- DOTS -->
+        <div class="hero-dots" id="heroDots"></div>
+
+        <!-- SCROLL INDICATOR -->
+        <div class="hero-scroll">
+            <span>Scroll Down</span>
+            <i class="ri-arrow-down-line"></i>
+        </div>
+
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="about" id="about">
+        <div class="inner">
+            <div class="about-image">
+                <img src="pichead.png" alt="Modern Interior">
+            </div>
+            <div class="about-content">
+                <h4>About Us</h4>
+                <h2>We Build Modern &amp; Beautiful Homes</h2>
+                <p>
+                    6x6 Builders specializes in high-quality home renovations, remodeling, and interior transformations. We focus on creating elegant, functional, and comfortable living spaces for every client.
+                </p>
+                <a href="about.html" class="about-btn">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="services" id="services">
+        <div class="inner">
+            <div class="section-title">
+                <h4>Our Services</h4>
+                <h2>What We Offer</h2>
+            </div>
+            <div class="service-container">
+
+                <div class="service-card">
+                    <div class="sc-img">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=800&auto=format&fit=crop" alt="Interior Fit-Out">
+                    </div>
+                    <div class="sc-body">
+                        <i class="ri-home-4-line"></i>
+                        <h3>Interior Fit-Out</h3>
+                        <p>Transform your space with our complete Interior Fit-Out solutions designed for comfort, elegance, and functionality.</p>
+                        <a href="services.html" class="sc-link">Learn More <i class="ri-arrow-right-line"></i></a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="sc-img">
+                        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=800&auto=format&fit=crop" alt="Maintenance">
+                    </div>
+                    <div class="sc-body">
+                        <i class="ri-tools-line"></i>
+                        <h3>Maintenance</h3>
+                        <p>Keep your property in excellent condition with our reliable and professional maintenance services.</p>
+                        <a href="services.html" class="sc-link">Learn More <i class="ri-arrow-right-line"></i></a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="sc-img">
+                        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=800&auto=format&fit=crop" alt="Construction">
+                    </div>
+                    <div class="sc-body">
+                        <i class="ri-building-line"></i>
+                        <h3>Construction</h3>
+                        <p>Build with confidence through our professional construction services with premium quality finishes.</p>
+                        <a href="services.html" class="sc-link">Learn More <i class="ri-arrow-right-line"></i></a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="sc-img">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=800&auto=format&fit=crop" alt="Painting & Finishing">
+                    </div>
+                    <div class="sc-body">
+                        <i class="ri-paint-brush-line"></i>
+                        <h3>Wood Works, Custom Builts in & Cabinetry</h3>
+                        <p>Professional interior and exterior painting with premium materials for a flawless finish every time.</p>
+                        <a href="services.html" class="sc-link">Learn More <i class="ri-arrow-right-line"></i></a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="sc-img">
+                        <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?q=80&w=800&auto=format&fit=crop" alt="Flooring & Tiling">
+                    </div>
+                    <div class="sc-body">
+                        <i class="ri-door-open-line"></i>
+                        <h3>Renovation & Restoration</h3>
+                        <p>Expert installation of hardwood, tile, and luxury vinyl flooring to elevate your space with style.</p>
+                        <a href="services.html" class="sc-link">Learn More <i class="ri-arrow-right-line"></i></a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="sc-img">
+                        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?q=80&w=800&auto=format&fit=crop" alt="Electrical & Plumbing">
+                    </div>
+                    <div class="sc-body">
+                        <i class="ri-lightbulb-line"></i>
+                        <h3>All Utility Works: Mechanical, Electrical & Plumbing and Sanitary</h3>
+                        <p>Licensed electrical and plumbing work to keep your home safe, up to code, and fully functional.</p>
+                        <a href="services.html" class="sc-link">Learn More <i class="ri-arrow-right-line"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= WORK ================= -->
+    <section class="work" id="work">
+        <div class="inner">
+            <div class="section-title">
+                <h4>Our Work</h4>
+                <h2>Recent Projects</h2>
+            </div>
+            <div class="work-container">
+                <a href="work.html" class="work-card">
+                    <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=1200&auto=format&fit=crop" alt="Project 1">
+                    <div class="work-overlay"><span>View Project</span></div>
+                </a>
+                <a href="work.html" class="work-card">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1200&auto=format&fit=crop" alt="Project 2">
+                    <div class="work-overlay"><span>View Project</span></div>
+                </a>
+                <a href="work.html" class="work-card">
+                    <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?q=80&w=1200&auto=format&fit=crop" alt="Project 3">
+                    <div class="work-overlay"><span>View Project</span></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="contact" id="contact">
+        <div class="inner">
+            <div class="section-title">
+                <h4>Contact Us</h4>
+                <h2>Get A Free Estimate</h2>
+            </div>
+            <form class="contact-form">
+                <input type="text"  placeholder="Your Name"    required>
+                <input type="email" placeholder="Your Email"   required>
+                <textarea rows="6"  placeholder="Your Message"></textarea>
+                <button type="submit">Send Message</button>
+            </form> 
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <h2>6x6 Builders</h2>
+        <p>© 2026 All Rights Reserved.</p>
+    </footer>
+
+    <!-- CHAT BUTTON -->
+    <div class="chat-btn" id="chatBtn" onclick="toggleChat()">
+        <i class="ri-message-3-fill"></i>
+        <span>Let's Chat!</span>
+    </div>
+
+    <!-- CHAT POPUP -->
+    <div class="chat-popup" id="chatPopup">
+        <div class="chat-popup-head">
+            <div>
+                <h4>6x6 Builders</h4>
+                <p>We're here to help! Reach us on:</p>
+            </div>
+            <button class="chat-popup-close" onclick="toggleChat()">
+                <i class="ri-close-line"></i>
+            </button>
+        </div>
+        <div class="chat-popup-body">
+            <p>Choose a platform to connect with us directly:</p>
+            <div class="chat-socmed">
+                <a href="https://facebook.com" target="_blank" class="btn-fb">
+                    <i class="ri-facebook-fill"></i> Facebook
+                </a>
+                <a href="https://instagram.com" target="_blank" class="btn-ig">
+                    <i class="ri-instagram-line"></i> Instagram
+                </a>
+                <a href="https://wa.me/1234567890" target="_blank" class="btn-wa">
+                    <i class="ri-whatsapp-line"></i> WhatsApp
+                </a>
+                <a href="https://tiktok.com" target="_blank" class="btn-tiktok">
+                    <i class="ri-tiktok-line"></i> TikTok
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="nav.js"></script>
+    <script src="chat.js"></script>
+    <script>
+        // ===== HERO SLIDER =====
+        const slides   = document.querySelectorAll('.hero-slide');
+        const dotsWrap = document.getElementById('heroDots');
+        let current    = 0;
+        let timer;
+
+        // Build dots
+        slides.forEach((_, i) => {
+            const d = document.createElement('button');
+            d.className = 'hero-dot' + (i === 0 ? ' active' : '');
+            d.setAttribute('aria-label', 'Go to slide ' + (i + 1));
+            d.addEventListener('click', () => goTo(i));
+            dotsWrap.appendChild(d);
+        });
+
+        function goTo(n) {
+            slides[current].classList.remove('active');
+            document.querySelectorAll('.hero-dot')[current].classList.remove('active');
+            current = (n + slides.length) % slides.length;
+            slides[current].classList.add('active');
+            document.querySelectorAll('.hero-dot')[current].classList.add('active');
+            resetTimer();
+        }
+
+        function resetTimer() {
+            clearInterval(timer);
+            timer = setInterval(() => goTo(current + 1), 5000);
+        }
+
+        document.getElementById('heroPrev').addEventListener('click', () => goTo(current - 1));
+        document.getElementById('heroNext').addEventListener('click', () => goTo(current + 1));
+
+        // Auto-play
+        resetTimer();
+    </script>
+
+</body>
+</html>
